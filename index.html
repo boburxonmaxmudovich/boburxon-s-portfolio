@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="uz">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Boburkhon — Portfolio</title>
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+    <meta name="theme-color" content="#ffffff">
+</head>
+
+<body>
+    <header class="site-header">
+        <div class="container header-inner">
+            <div class="brand">
+                <h1>Boburkhon Maxmudovich</h1>
+                <p class="role">Frontend Developer</p>
+            </div>
+
+            <nav class="nav" aria-label="Main navigation">
+                <a href="#projects">Projects</a>
+                <a href="#skills">Skills</a>
+                <a href="#contact">Contact</a>
+            </nav>
+
+            <div class="controls">
+                <button class="theme-toggle" aria-label="Toggle theme" title="Light / Dark">🌓</button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero container">
+            <div class="hero-left">
+                <h2 class="headline">Toza, silliq va tez frontend yechimlar</h2>
+                <p class="lead">HTML • CSS • TypeScript • React loyihalar bilan tayyor. 🚀</p>
+                <div class="actions">
+                    <a class="btn cta" href="#projects">Loyihalarni ko‘rish</a>
+                    <a class="btn ghost" href="#contact">Kontakt</a>
+                </div>
+            </div>
+
+            <div class="hero-avatar">
+                <img src="assets/images/profile.jpg" alt="Boburkhon" class="profile" onerror="this.style.display='none'">
+            </div>
+        </section>
+
+        <section id="projects" class="container projects">
+            <div class="projects-header">
+                <h3>Loyihalar</h3>
+                <div class="tabs" role="tablist">
+                    <button class="tab-btn active" data-tab="react" role="tab">React</button>
+                    <button class="tab-btn" data-tab="static" role="tab">HTML/CSS</button>
+                </div>
+            </div>
+
+            <div id="projects-react" class="project-grid" data-tab-content aria-live="polite"></div>
+            <div id="projects-static" class="project-grid hidden" data-tab-content aria-hidden="true"></div>
+        </section>
+
+        <section id="skills" class="container skills">
+            <h3>Skills</h3>
+            <div id="skill-grid" class="skill-grid"></div>
+        </section>
+
+        <section id="contact" class="container contact">
+            <h3>Contact</h3>
+            <form id="contact-form" class="contact-form" novalidate>
+                <label>Ism <input type="text" name="name" required></label>
+                <label>Email <input type="email" name="email" required></label>
+                <label>Xabar <textarea name="message" rows="4" required></textarea></label>
+                <button class="btn" type="submit">Yuborish</button>
+            </form>
+
+            <div class="socials">
+                <a href="https://github.com/boburxonmaxmudovich" target="_blank" rel="noopener">GitHub</a>
+                <a id="vercel-link" href="https://to-do-list-react1-green.vercel.app/" target="_blank" rel="noopener">Live demo</a>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <p>© <span id="year"></span> Boburkhon Maxmudovich — All rights reserved.</p>
+        </div>
+    </footer>
+    <script src="script.js" defer></script>
+</body>
+
+</html>
